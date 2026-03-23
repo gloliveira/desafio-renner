@@ -13,19 +13,6 @@ Esta é a versão definitiva da API de Banco Digital para o desafio técnico da 
     - Swagger UI: `http://localhost:8080/swagger-ui.html`
     - Console H2: `http://localhost:8080/h2-console`
 
-## 🛠️ Configuração do IntelliJ (IMPORTANTE)
-
-Se o IntelliJ apresentar erros de "Cannot find symbol" ou "Variable not initialized" ao abrir o projeto, siga estes passos para ativar o suporte ao Lombok:
-
-1.  **Ativar Processamento de Anotações:**
-    - Vá em `File > Settings` (ou `IntelliJ IDEA > Settings` no Mac).
-    - Navegue até `Build, Execution, Deployment > Compiler > Annotation Processors`.
-    - Marque a caixa **"Enable annotation processing"**.
-2.  **Plugin do Lombok:**
-    - Certifique-se de que o plugin do Lombok está instalado e habilitado em `File > Settings > Plugins`.
-3.  **Atualizar Maven:**
-    - Clique com o botão direito no arquivo `pom.xml` e selecione `Maven > Reload Project`.
-
 ## ✨ Funcionalidades e Melhorias
 
 | Categoria | Descrição |
